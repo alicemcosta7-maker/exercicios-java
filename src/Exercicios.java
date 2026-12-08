@@ -16,8 +16,6 @@ public class Exercicio10 {
 
                     if (numeros[j] > numeros [j + 1]) {
 
-                        int auxiliar = numeros[j];
-
                         numeros[j] = numeros [j + 1];
 
                         numeros[j + 1] = auxiliar;
